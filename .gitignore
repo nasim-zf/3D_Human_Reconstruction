@@ -1,0 +1,60 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets and third-party assets
+data/
+datasets/
+THuman2.1*/
+2K2K*/
+smplx/
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.weights
+
+# Generated outputs
+outputs/
+results/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Local machine-specific configuration
+local_config.*
+config.local.*
+
+# Python packaging
+build/
+dist/
+*.egg-info/

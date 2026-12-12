@@ -1,0 +1,20 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated research article and software release."
+
+title: "Silhouette-based 3D Human Network Reconstruction via Topology-aware Graph Residual Refinement"
+
+type: software
+
+authors:
+  - family-names: "Zolfaghari"
+    given-names: "Nasim"
+
+  - family-names: "Ebrahimi"
+    given-names: "Afshin"
+
+version: "1.0.0"
+
+license: MIT
+
+repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
